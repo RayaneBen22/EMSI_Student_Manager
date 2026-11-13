@@ -5,3 +5,5 @@ student_manager
 *.o
 *.exe
 .DS_Store
+/emsi_student_manager
+/etudiants.txt
