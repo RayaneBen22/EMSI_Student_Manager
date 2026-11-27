@@ -4,7 +4,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
-#include "Etudiant.h"
+#include "etudiant.h"
 
 using namespace std;
 
