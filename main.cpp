@@ -4,15 +4,10 @@
 #include <iostream>
 #include <string>
 #include <vector>
+#include "Etudiant.h"
 
 using namespace std;
 
-struct Etudiant {
-    int id;
-    string nom;
-    string prenom;
-    int age;
-};
 
 constexpr size_t MAX_ETUDIANTS = 100;
 constexpr char FICHIER_ETUDIANTS[] = "etudiants.txt";
