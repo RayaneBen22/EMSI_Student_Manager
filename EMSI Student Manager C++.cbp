@@ -31,10 +31,15 @@
 		<Compiler>
 			<Add option="-Wall" />
 			<Add option="-std=c++17" />
+			<Add directory="include" />
 		</Compiler>
-		<Unit filename="main.cpp">
-			<Option compilerVar="CPP" />
+		<Unit filename="include/etudiant.h" />
+		<Unit filename="include/stockage.h">
+			<Option compilerVar="CC" />
+			<Option compile="1" />
+			<Option link="1" />
 		</Unit>
+		<Unit filename="main.cpp" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>
