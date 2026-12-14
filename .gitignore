@@ -8,3 +8,4 @@ student_manager
 /emsi_student_manager
 /etudiants.txt
 *.depend
+*.layout

@@ -33,13 +33,16 @@
 			<Add option="-std=c++17" />
 			<Add directory="include" />
 		</Compiler>
+		<Unit filename="include/affichage.h" />
 		<Unit filename="include/etudiant.h" />
-		<Unit filename="include/stockage.h">
-			<Option compilerVar="CC" />
-			<Option compile="1" />
-			<Option link="1" />
-		</Unit>
+		<Unit filename="include/fichier.h" />
+		<Unit filename="include/gestion.h" />
+		<Unit filename="include/saisie.h" />
 		<Unit filename="main.cpp" />
+		<Unit filename="src/affichage.cpp" />
+		<Unit filename="src/fichier.cpp" />
+		<Unit filename="src/gestion.cpp" />
+		<Unit filename="src/saisie.cpp" />
 		<Extensions />
 	</Project>
 </CodeBlocks_project_file>
