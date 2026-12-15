@@ -9,3 +9,4 @@ student_manager
 /etudiants.txt
 *.depend
 *.layout
+installer/Output/
